@@ -1,0 +1,7 @@
+arabic_reshaper
+certifi
+chardet
+idna
+python-bidi
+requests
+urllib3
